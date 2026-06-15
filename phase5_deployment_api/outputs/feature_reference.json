@@ -1,0 +1,18 @@
+{
+  "billed_quantile_edges": [
+    500.0,
+    11582.45,
+    19644.85,
+    28398.065000000002,
+    88539.01
+  ],
+  "dept_median_cost": {
+    "Cardiology": 19582.89,
+    "ER": 19686.06,
+    "General": 19600.6,
+    "ICU": 19650.86,
+    "Neurology": 19609.85,
+    "Orthopedics": 19754.84
+  },
+  "default_days_since_registration": 4
+}

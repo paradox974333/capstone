@@ -1,0 +1,22 @@
+{
+  "model_a_visit_risk": {
+    "selected_algorithm": "logistic_regression",
+    "macro_f1": 0.35193647843803305,
+    "critical_recall": 0.20576923076923076,
+    "baseline": {
+      "strategy": "always predict 'Low'",
+      "accuracy": 0.4911018058099974,
+      "macro_f1": 0.21956998683633175
+    }
+  },
+  "model_b_claim_outcome": {
+    "selected_algorithm": "logistic_regression",
+    "macro_f1": 0.35032525157071853,
+    "critical_recall": 0.7158081705150977,
+    "baseline": {
+      "strategy": "always predict 'Paid'",
+      "accuracy": 0.600366396231353,
+      "macro_f1": 0.25009539384028345
+    }
+  }
+}

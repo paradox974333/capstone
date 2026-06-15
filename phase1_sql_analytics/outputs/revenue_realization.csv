@@ -1,0 +1,4 @@
+claim_status,claims,total_billed,total_approved,total_revenue_leakage,avg_billed,avg_payment_days
+Paid,14940,319181260.67,302266217.1,16915043.57,21364.21,12.53
+Pending,6263,127700774.24,84889671.27,42811102.97,20389.71,14.07
+Rejected,3797,74886901.14,0.0,74886901.14,19722.65,13.4

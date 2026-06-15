@@ -1,0 +1,5 @@
+attribute,recall_gap,selection_rate_gap
+gender,0.006,0.015
+city,0.108,0.026
+insurance_provider,0.054,0.026
+age_band,0.148,0.021

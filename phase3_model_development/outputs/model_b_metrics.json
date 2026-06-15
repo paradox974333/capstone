@@ -1,0 +1,80 @@
+{
+  "model_key": "B",
+  "target": "claim_status",
+  "selected_algorithm": "logistic_regression",
+  "labels": [
+    "Paid",
+    "Pending",
+    "Rejected"
+  ],
+  "critical_class": "Rejected",
+  "macro_f1": 0.35032525157071853,
+  "critical_recall": 0.7158081705150977,
+  "classification_report": {
+    "Paid": {
+      "precision": 0.6710321172435297,
+      "recall": 0.46904969485614645,
+      "f1-score": 0.5521488133418858,
+      "support": 4588.0
+    },
+    "Pending": {
+      "precision": 0.28367875647668395,
+      "recall": 0.11358921161825726,
+      "f1-score": 0.1622222222222222,
+      "support": 1928.0
+    },
+    "Rejected": {
+      "precision": 0.22003822003822004,
+      "recall": 0.7158081705150977,
+      "f1-score": 0.3366047191480476,
+      "support": 1126.0
+    },
+    "accuracy": 0.4157288667887987,
+    "macro avg": {
+      "precision": 0.39158303125281124,
+      "recall": 0.4328156923298338,
+      "f1-score": 0.35032525157071853,
+      "support": 7642.0
+    },
+    "weighted avg": {
+      "precision": 0.5068556702647733,
+      "recall": 0.4157288667887987,
+      "f1-score": 0.42201519416615,
+      "support": 7642.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2152,
+      483,
+      1953
+    ],
+    [
+      805,
+      219,
+      904
+    ],
+    [
+      250,
+      70,
+      806
+    ]
+  ],
+  "baseline": {
+    "strategy": "always predict 'Paid'",
+    "accuracy": 0.600366396231353,
+    "macro_f1": 0.25009539384028345
+  },
+  "candidates": {
+    "logistic_regression": {
+      "macro_f1": 0.35032525157071853,
+      "critical_recall": 0.7158081705150977
+    },
+    "random_forest": {
+      "macro_f1": 0.3581930671764237,
+      "critical_recall": 0.6882770870337478
+    }
+  },
+  "n_train": 17358,
+  "n_test": 7642
+}

@@ -1,0 +1,6 @@
+column,q1,q3,iqr,lower_fence,upper_fence,n_outliers,pct_outliers
+age,33.0,57.0,24.0,-3.0,93.0,0,0.0
+length_of_stay_hours,9.96,27.31,17.35,-16.07,53.34,256,1.02
+billed_amount,11582.45,28398.06,16815.62,-13640.97,53621.49,373,1.49
+approved_amount,4603.07,24845.02,20241.95,-25759.85,55207.94,250,1.06
+payment_days,8.0,17.0,9.0,-5.5,30.5,509,2.1

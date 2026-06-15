@@ -1,0 +1,82 @@
+{
+  "n_checks": 15,
+  "n_fail": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "domain:gender",
+      "status": "PASS",
+      "detail": "all in domain"
+    },
+    {
+      "check": "domain:city",
+      "status": "PASS",
+      "detail": "all in domain"
+    },
+    {
+      "check": "domain:insurance_provider",
+      "status": "PASS",
+      "detail": "all in domain"
+    },
+    {
+      "check": "domain:department",
+      "status": "PASS",
+      "detail": "all in domain"
+    },
+    {
+      "check": "domain:visit_type",
+      "status": "PASS",
+      "detail": "all in domain"
+    },
+    {
+      "check": "range:age",
+      "status": "PASS",
+      "detail": "0 rows out of [0,120]"
+    },
+    {
+      "check": "range:length_of_stay_hours",
+      "status": "PASS",
+      "detail": "0 rows out of [0,2000]"
+    },
+    {
+      "check": "range:billed_amount",
+      "status": "PASS",
+      "detail": "0 rows out of [0,10000000.0]"
+    },
+    {
+      "check": "range:chronic_flag",
+      "status": "PASS",
+      "detail": "0 rows out of [0,1]"
+    },
+    {
+      "check": "nonnull:age",
+      "status": "PASS",
+      "detail": "0 nulls"
+    },
+    {
+      "check": "nonnull:gender",
+      "status": "PASS",
+      "detail": "0 nulls"
+    },
+    {
+      "check": "nonnull:department",
+      "status": "PASS",
+      "detail": "0 nulls"
+    },
+    {
+      "check": "nonnull:visit_type",
+      "status": "PASS",
+      "detail": "0 nulls"
+    },
+    {
+      "check": "nonnull:length_of_stay_hours",
+      "status": "PASS",
+      "detail": "0 nulls"
+    },
+    {
+      "check": "nonnull:billed_amount",
+      "status": "PASS",
+      "detail": "0 nulls"
+    }
+  ]
+}

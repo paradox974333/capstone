@@ -1,0 +1,5 @@
+insurance_provider,total_claims,paid_claims,pending_claims,rejected_claims,rejection_rate_pct,paid_rate_pct,avg_payment_days,total_billed,total_revenue_leakage
+SecureLife,5965,3598,1431,936,15.69,60.32,13.08,126289039.58,32518153.25
+MediCareX,6532,3875,1661,996,15.25,59.32,13.01,134591163.08,34455694.29
+HealthPlus,6220,3680,1609,931,14.97,59.16,13.08,130180740.75,33928965.67
+CareOne,6283,3787,1562,934,14.87,60.27,13.03,130707992.64,33710234.47
